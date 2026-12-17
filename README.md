@@ -23,10 +23,10 @@ Verified via `npm run build` inside `frontend/ai-learning`:
 ## Performance & Testing
 
 | Test                         | Tool                                    | Result                                        | Notes                                                               |
-| ---------------------------- | --------------------------------------- | --------------------------------------------- | ------------------------------------------------------------------- |
+| ---------------------------- | --------------------------------------- | --------------------------------------------- | ------------------------------------------------------------------- | ------ |
 | Frontend Load (`/login`)     | Lighthouse 13.6.0 (`preview` / Desktop) | Performance: **100**, Best Practices: **100** | FCP: 0.2s, LCP: 0.2s, TBT: 0ms, CLS: 0, SI: 0.4s                    |
 | Frontend Load (`/dashboard`) | Lighthouse 13.6.0 (`preview` / Desktop) | Performance: **98**, Best Practices: **100**  | FCP: 0.2s, LCP: 1.0s, TBT: 0ms, CLS: 0, SI: 0.8s (26 passed audits) |
-| API Response                 | Browser Network Tab                     | —                                             | Standard GET routes                                                 |
+| API Response                 | Browser Network Tab (cache disabled)    | **914 ms** (`GET /dashboard`)                 | `200 OK`, `1.1 kB` (`Finish: 1.32 s`)                               | routes |
 | Backend Tests                | Jest (`npm test`)                       | **12/12 passed**                              | 3/3 test suites passed in `6.201 s`                                 |
 
 ![Login Lighthouse Report](docs/lighthouse.png)
